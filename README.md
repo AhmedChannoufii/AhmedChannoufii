@@ -1,9 +1,9 @@
 👋 Hello, I'm Ahmed Channoufi
 =============================
 
-### Software Engineer | Data Science & Full-Stack Development
+### Data Science Master’s Student | Software Engineering | Machine Learning & Analytics
 
-Welcome to my GitHub! I'm a **Software Engineer** based in Tunisia, graduating from **ISLAIB Béja** in Software Engineering and Information Systems. I enjoy building full-stack web applications and working with data — from predictive modeling to interactive dashboards.
+Welcome to my GitHub! I'm a **Software Engineer** based in Tunisia, graduating from **ISLAIB Béja** in Software Engineering and Information Systems. currently pursuing a Professional Master's Degree in Computer Science: Data Science.
 
 ---
 
@@ -14,8 +14,6 @@ Welcome to my GitHub! I'm a **Software Engineer** based in Tunisia, graduating f
 - 📊 Experienced in predictive modeling (**Data Science / ML**) — churn prediction, XGBoost, CRISP-DM
 - 🌍 Trilingual — Arabic, French, English
 - 🚀 Open to Software Engineering, Data Science, and AI opportunities
-- 🛒 Also building a freelance presence in Data Analytics / ML on Fiverr
-
 ---
 
 ## 🛠️ Skills & Tools
